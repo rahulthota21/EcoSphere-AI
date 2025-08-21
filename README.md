@@ -10,7 +10,7 @@ This project has been accepted for presentation at the **6th Congress on Intelli
 
 ## 📸 Screenshots
 
-Here's a glimpse of the EcoSphere AI user interface.
+Here's a glimpse of the EcoSphere AI User interface.
 
 | Main Interface | Analysis Results |
 | :---: | :---: |
